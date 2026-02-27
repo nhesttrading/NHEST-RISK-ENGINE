@@ -1,0 +1,5 @@
+{
+  "name": "Remix: NHEST RISK ENGINE",
+  "description": "A trading dashboard with broker API integration, webhook signal handling, and a risk/scaling engine.",
+  "requestFramePermissions": []
+}
